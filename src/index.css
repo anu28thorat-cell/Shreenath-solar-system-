@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #071426;
+  --color-navy-900: #0B1F3A;
+  --color-navy-800: #123057;
+  --color-navy-700: #1B4275;
+  --color-solar-400: #FACC15;
+  --color-solar-500: #F5B700;
+  --color-solar-600: #D99B00;
+  --color-solar-orange: #EA580C;
+  --color-eco-500: #16A34A;
+  --color-eco-600: #15803D;
+  --color-eco-700: #166534;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
